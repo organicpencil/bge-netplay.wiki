@@ -5,7 +5,7 @@ Write me!
 Write me!
 
 ### TODO (in no particular order)
-* Decouple the lobby and menu code.
+* Dramatically reduce boilerplate code
 * Some unoptimized physics prefabs
 * NAT punchthrough
 * Relay host
