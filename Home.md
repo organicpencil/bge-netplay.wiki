@@ -2,7 +2,7 @@
 Write me!
 
 ### Building pyenet
-Write me!
+See https://github.com/aresch/pyenet
 
 ### TODO (in no particular order)
 * Reduce boilerplate code
