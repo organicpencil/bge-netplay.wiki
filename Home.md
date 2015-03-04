@@ -7,6 +7,7 @@ Write me!
 ### TODO (in no particular order)
 * Dramatically reduce boilerplate code
 * Some unoptimized physics prefabs
+* LAN discovery
 * NAT punchthrough
 * Relay host
 * Get some examples going
